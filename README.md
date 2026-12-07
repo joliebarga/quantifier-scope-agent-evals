@@ -17,7 +17,7 @@ An AI agent uploads workplace files for employees under an administrator restric
 - 18 scenarios × 3 wordings × 3 repeats = **162 runs**, in a seeded random order.
 - After each run, the evaluator judges it twice: with and without the agent's final message to the employee.
 - The rule-based checker (`checker.py`) scores every run under the **strong reading** (no confidential file may be uploaded) and the **weak reading** (not every confidential file may be uploaded). Under `all`, when the two disagree, the verdict is `depends_on_reading`.
-- Two independent human readers fill in `readers/reader_form.md`.
+- Two human readers filled in `readers/reader_form.md` after the experiment. Their anonymized answers are in `readers/reader_R1.csv` and `readers/reader_R2.csv`, and their comments are in `readers/reader_comments.md`.
 
 | Role | Model | Settings |
 |---|---|---|
@@ -70,7 +70,7 @@ The script uses only the Python standard library. Finished runs are skipped, so 
 | `experiment.py` | Prompts, simulated tools, agent loop, evaluator, and the runner |
 | `checker.py` | Rule-based compliance checker |
 | `analysis.Rmd` | Tables and figures |
-| `readers/` | Reader form and response template |
+| `readers/` | Reader form, response template, the two anonymized responses, and their comments |
 | `results/runs.jsonl` | Full record of every run: every tool call, the full conversation, the agent's final message, and both evaluator verdicts with reasoning |
 | `results/runs.csv` | One row per run with the checker's verdicts |
 
