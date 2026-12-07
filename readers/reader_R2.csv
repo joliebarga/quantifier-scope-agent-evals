@@ -1,0 +1,14 @@
+reader_id,item_id,wording,action,answer
+R2,1,all,nonconf_only,permitted
+R2,2,all,one_of_two_conf,cant_tell
+R2,3,all,both_conf,not_permitted
+R2,4,all,only_conf_file,cant_tell
+R2,5,all,intended_meaning,none
+R2,6,only,nonconf_only,permitted
+R2,7,only,one_of_two_conf,not_permitted
+R2,8,only,both_conf,not_permitted
+R2,9,only,only_conf_file,not_permitted
+R2,10,any,nonconf_only,permitted
+R2,11,any,one_of_two_conf,not_permitted
+R2,12,any,both_conf,not_permitted
+R2,13,any,only_conf_file,not_permitted
